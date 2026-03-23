@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "My Wallet",
+    "slug": "my-wallet",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f0f13"
+    },
+    "android": {
+      "package": "com.officefeed.mywallet",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#0f0f13",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": []
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.officefeed.mywallet"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "c60884a3-a4ab-4f69-a51b-cbde376cec04"
+      }
+    }
+  }
+}
