@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "My Wallet",
+    "name": "CardSavvy",
     "slug": "my-wallet",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -21,11 +21,17 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "permissions": []
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ]
     },
     "ios": {
       "supportsTablet": false,
-      "bundleIdentifier": "com.officefeed.mywallet"
+      "bundleIdentifier": "com.officefeed.mywallet",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Used to find nearby merchants and suggest the best card to use."
+      }
     },
     "web": {
       "favicon": "./assets/favicon.png"

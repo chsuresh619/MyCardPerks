@@ -37,3 +37,42 @@ export interface WalletCard {
   color: number;
   data: CsvCard;
 }
+
+// ── Context-aware suggestion types ──────────────────────────────────────────
+
+export type MerchantType =
+  | 'dining'
+  | 'grocery'
+  | 'gas'
+  | 'hotel'
+  | 'travel'
+  | 'entertainment'
+  | 'shopping'
+  | 'pharmacy'
+  | 'transit'
+  | 'streaming';
+
+export interface NearbyMerchant {
+  name: string;
+  type: MerchantType;
+  distance: number; // metres from user
+}
+
+export interface MerchantGroup {
+  type: MerchantType;
+  label: string;
+  emoji: string;
+  merchants: NearbyMerchant[];
+}
+
+export interface CardSuggestion {
+  card: WalletCard;
+  rewardRate: number;
+  rewardType: string;
+  rewardCategory: string;
+}
+
+export interface SuggestionResult {
+  merchantGroup: MerchantGroup;
+  bestCard: CardSuggestion | null;
+}
